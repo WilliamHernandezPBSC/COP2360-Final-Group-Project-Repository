@@ -14,11 +14,11 @@ class Contractor // Our group had many drafts to both of the classes, Tahj Denis
 
     private int contractorNumber;
 
-    private string startDate; // This has been changed into a string so that the class could be created by the user. The DateTime is incompatible with the user creation of a class.
+    private DateTime startDate; // This has been changed into a string so that the class could be created by the user. The DateTime is incompatible with the user creation of a class.
 
  
 
-    public Contractor(string name, int number, string date)
+    public Contractor(string name, int number, DateTime date)
 
     {
 
@@ -56,7 +56,7 @@ class Contractor // Our group had many drafts to both of the classes, Tahj Denis
 
  
 
-    public string StartDate
+    public DateTime StartDate
 
     {
 
@@ -76,7 +76,7 @@ class Subcontractor : Contractor // Derivative of the Contractor Class.
     private double hourlyPayRate;
 
 
-    public Subcontractor(string name, int number, string date,
+    public Subcontractor(string name, int number, DateTime date,
 
                          int shift, double hourlyPayRate)
 
@@ -186,7 +186,7 @@ class Program
 
                   
                
-                  Subcontractor subContractors = new Subcontractor(inputString ?? "NULL", inputNumber, System.DateTime.Parse(inputString ?? "1/1/1969"), inputNumber2, inputDouble); // I added Null fallbacks to prevent warnings.
+                  Subcontractor subContractors = new Subcontractor(inputString ?? "NULL", inputNumber, System.DateTime.Parse(inputString2 ?? "1/1/1969"), inputNumber2, inputDouble); // I added Null fallbacks to prevent warnings.
 
                    
 
