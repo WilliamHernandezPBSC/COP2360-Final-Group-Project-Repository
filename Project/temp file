@@ -1,2 +1,22 @@
 Rujumba Here.  What can I help out with?
 7:38 PM Reading our outline right now
+
+Does this work?
+
+class Program
+
+{
+
+    static Subcontractor CreateSubcontractor()
+    {
+    
+        return new Subcontractor("Sam", 101, DateTime.Today, 2, 20.00);
+
+    }   
+        static void Main(string[] args)
+        {
+            Subcontractor worker = CreateSubcontractor(); /*We have our subcontractor as worker*/ 
+            float pay = worker.CalculatePay(10); /*Calculating the pay for our subconstractor, consisting of 10 hrs*/
+            Console.WriteLine(worker.ContractorName, " pay ", pay);
+        }
+}
