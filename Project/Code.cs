@@ -161,7 +161,7 @@ class Program
              Console.WriteLine("Please type in these options:");
              Console.WriteLine("Add, View and Calculate, Quit");
             
-             string? caseString = Console.ReadLine();
+             string? caseString = Console.ReadLine()?.ToLower();
              string? inputString;
              string? inputString2;
              int inputNumber;
