@@ -184,8 +184,9 @@ class Program
                   Console.WriteLine("What should the Pay Rate of the Subcontractor be?");
                   inputDouble = Convert.ToDouble(Console.ReadLine());
 
-
-                  Subcontractor subContractors = new Subcontractor(inputString ?? "NULL", inputNumber, inputString2  ?? "1/1/1969", inputNumber2, inputDouble); // I added Null fallbacks to prevent warnings.
+                  DateTime startDate = DateTime.Parse(inputString ?? "1/1/1969");
+               
+                  Subcontractor subContractors = new Subcontractor(inputString ?? "NULL", inputNumber, startDate, inputNumber2, inputDouble); // I added Null fallbacks to prevent warnings.
 
                    
 
