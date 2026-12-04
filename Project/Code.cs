@@ -171,13 +171,13 @@ class Program
 
              switch(caseString)
              {
-                 case "Add": // Simply adds the Subcontractor.
+                 case "add": // Simply adds the Subcontractor.
                 
                   Console.WriteLine("What should the name of the Subcontractor be?");
                   inputString = Console.ReadLine();
                   Console.WriteLine("What should the number of the Subcontractor be?");
                   inputNumber = Convert.ToInt32(Console.ReadLine());
-                  Console.WriteLine("What should the start date of the Subcontractor be?");
+                  Console.WriteLine("What should the start date of the Subcontractor be? (Example 1/1/26)");
                   inputString2 = Console.ReadLine();
                   Console.WriteLine("What should the shift of the Subcontractor be? // 1: Day // 2: Night ");
                   inputNumber2 = Convert.ToInt32(Console.ReadLine());
@@ -196,7 +196,7 @@ class Program
                   
                   break;
                 
-                 case "View and Calculate": // This is the hardest part of the program to code, we only managed to figure it out by using linq.
+                 case "view and calculate": // This is the hardest part of the program to code, we only managed to figure it out by using linq.
                      Console.WriteLine("What is the Subcontractor you are trying to view and Calculate");
 
                      Console.WriteLine("");
@@ -230,7 +230,7 @@ class Program
                          
                      break;
                 
-                 case "Quit": // This is pretty similar from the other group project.
+                 case "quit": // This is pretty similar from the other group project.
                      escape = true; 
                      Console.WriteLine("Goodbye.");
                      break;
